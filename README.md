@@ -191,4 +191,4 @@ play_game()
 <img width="235" height="722" alt="image" src="https://github.com/user-attachments/assets/6db47fa9-7e3a-470c-a185-cbb3b589449b" />
 
 ## RESULT:
-          Thus the Implementation of Alpha-beta pruning of Minimax Search Algorithm for a Simple TIC-TAC-TOE game is executed successfully.
+Thus the Implementation of Alpha-beta pruning of Minimax Search Algorithm for a Simple TIC-TAC-TOE game is executed successfully.
